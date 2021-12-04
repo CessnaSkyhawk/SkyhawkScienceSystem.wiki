@@ -96,4 +96,4 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | X-20 Moroz | Supported |
 | Ziegler Launch System | Supported |
 
-`Editors Note - notepad++'s feature to add tet at the beginning of the line w/ ^ and at the end with $ is really handy for making big tables like this!`
+`Editors Note - notepad++'s feature to add text at the beginning of the line w/ ^ and at the end with $ is really handy for making big tables like this!`
