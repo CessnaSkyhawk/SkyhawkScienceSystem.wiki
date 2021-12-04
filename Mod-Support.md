@@ -1,3 +1,16 @@
+#Mod Support
+We support a pretty big selection of mods in the Skyhawk Science System. In order to help organize them, I've created a system that I call "dependency levels" to help explain how they all fit in. There a few different tiers of dependency levels, which go as follows:
+
+**Hard Requirement** - Must be installed for SSS to properly function (Ex. Community Resource Pack)
+
+**Soft Requirement** - Aren't truly required for SSS to function properly, but are required for certain features to work, such as fuel cell and ntr switches (Ex. Rational Resources)
+
+**Integrated** - Alongside everything in supported, custom mechanics are made compatible with SSS balance, and custom science experiments and parts are rebalanced to fit SSS (Ex. Coatl Aerospace)
+
+**Supported** - Parts are given SSS tech placements, and basic patches (hypergolic engines and tankswitches) are applied, but other things, such as custom science experiments or custom mechanics are not (Ex. Tarsier Space Telescopes)
+
+**Supported*/Integrated*** - Mods within their respective tiers which I highly recommend considering for your playthrough, as they help to fill out empty parts of the tree, and otherwise are very enjoyable to play
+
 | Mod Name  | Dependency Level |
 | ------------- | ------------- |
 | SkyhawkScienceSystem | This is the Mod |
