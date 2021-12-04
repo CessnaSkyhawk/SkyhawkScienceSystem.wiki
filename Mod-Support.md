@@ -1,0 +1,84 @@
+| Mod Name  | Dependency Level |
+| ------------- | ------------- |
+| SkyhawkScienceSystem | This is the Mod |
+| B9PartSwitch | Hard Requirement |
+| Bluedog Design Bureau | Hard Requirement |
+| Community Resource Pack | Hard Requirement |
+| Module Manager | Hard Requirement |
+| Science Param Editor | Hard Requirement |
+| Squad/Stock KSP | Hard Requirement |
+| CryoTanks | Soft Requirement |
+| Rational Resources | Soft Requirement |
+| Rational Resources Nuclear Family | Soft Requirement |
+| Rational Resources Parts | Soft Requirement |
+| Coatl Aerospace/Probes Plus | Integrated* |
+| Making History | Integrated |
+| Airplane Plus | Supported* |
+| Cryogenic Engines | Supported* |
+| Far Future Technologies | Supported* |
+| Heat Control | Supported* |
+| Kerbal Atomics | Supported* |
+| Kerbal Planetary Base Systems | Supported* |
+| Kerbal Reusability Expansion | Supported* |
+| Missing History | Supported* |
+| MK-1 Stockalike Open Cockpit | Supported* |
+| Mk2 Expansion | Supported* |
+| Mk3 Expansion | Supported* |
+| Near Future Aeronautics | Supported* |
+| Near Future Construction | Supported* |
+| Near Future Electrics | Supported* |
+| Near Future Exploration | Supported* |
+| Near Future Launch Vehicles | Supported* |
+| Near Future Propulsion | Supported* |
+| Near Future Solar | Supported* |
+| Near Future Spacecraft | Supported* |
+| Planetside Exploration Technologies | Supported* |
+| Restock | Supported* |
+| Restock+ | Supported* |
+| Stockalike Mining Expansion | Supported* |
+| Stockalike Station Parts Redux | Supported* |
+| Tundra Exploration | Supported* |
+| Tundra Technologies | Supported* |
+| Blue Steel/Commonwealth Aeronautics | Supported |
+| BonVoyage | Supported |
+| Boring Crew Services | Supported |
+| Breaking Ground | Supported |
+| Chrayol Design Org | Supported |
+| CommNetAntennasExtension | Supported |
+| Commonwealth Rocketry Establishment | Supported |
+| Completely Non-Aggressive Rocketry | Supported |
+| ConformalDecals | Supported |
+| DeepFreeze | Supported |
+| Dodo Labs | Supported |
+| DSSHU | Supported |
+| Fuji Capsule | Supported |
+| GemstoneLV | Supported |
+| HabTech2 | Supported |
+| Hephaistos | Supported |
+| KeR-7 | Supported |
+| Kerbal Attachment System | Supported |
+| Kerbal Engineer | Supported |
+| Kerbal GPS Revived | Supported |
+| Kerbal Inventory System | Supported |
+| Kertemis Program | Supported |
+| Kerwis Chinese Aerospace Pack | Supported |
+| Konstellation Program | Supported |
+| kOS | Supported |
+| Luciole | Supported |
+| Mark IV Spaceplane System | Supported |
+| MechJeb | Supported |
+| Missing Robotics | Supported |
+| MK-33 | Supported |
+| PhotonCorp | Supported |
+| Provenance Aerospace | Supported |
+| reDIRECT | Supported |
+| RemoteTechRedev | Supported |
+| Rocket Motor Menagerie | Supported |
+| Shangsheng Orbital | Supported |
+| Shuttle Orbiter Construction Kit | Supported |
+| Special Delivery | Supported |
+| Stockish Project Orion | Supported |
+| Tea Kettle RCS | Supported |
+| UniversalStorage2 | Supported |
+| X-20 Moroz | Supported |
+| Ziegler Launch System | Supported |
