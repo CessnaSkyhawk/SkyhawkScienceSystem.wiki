@@ -9,7 +9,7 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 
 **Supported** - Parts are given SSS tech placements, and basic patches (hypergolic engines and tankswitches) are applied, but other things, such as custom science experiments or custom mechanics are not (Ex. Tarsier Space Telescopes)
 
-**Supported/Integrated** - Mods within their respective tiers which I highly recommend considering for your playthrough, as they help to fill out empty parts of the tree, and otherwise are very enjoyable to play
+**Supported/Integrated** (with a *) - Mods within their respective tiers which I highly recommend considering for your playthrough, as they help to fill out empty parts of the tree, and otherwise are very enjoyable to play
 
 | Mod Name  | Dependency Level |
 | ------------- | ------------- |
