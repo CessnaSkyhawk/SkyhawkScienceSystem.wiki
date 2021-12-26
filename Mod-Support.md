@@ -18,9 +18,9 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Bluedog Design Bureau | Hard Requirement |
 | Community Resource Pack | Hard Requirement |
 | Module Manager | Hard Requirement |
-| Science Param Editor | Hard Requirement |
 | Squad/Stock KSP | Hard Requirement |
 | CryoTanks | Soft Requirement |
+| Kopernicus* | Soft Requirement |
 | Rational Resources | Soft Requirement |
 | Rational Resources Nuclear Family | Soft Requirement |
 | Rational Resources Parts | Soft Requirement |
@@ -95,5 +95,6 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | UniversalStorage2 | Supported |
 | X-20 Moroz | Supported |
 | Ziegler Launch System | Supported |
+| Interstellar Fuel Switch | [See here](https://github.com/CessnaSkyhawk/SkyhawkScienceSystem/wiki/Interstellar-Fuel-Switch) |
 
 `Editors Note - notepad++'s feature to add text at the beginning of the line w/ ^ and at the end with $ is really handy for making big tables like this!`
