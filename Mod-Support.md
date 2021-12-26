@@ -27,8 +27,9 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Rational Resources Parts | Soft Requirement |
 | Coatl Aerospace/Probes Plus | Integrated* |
 | Explodium Breathing Engines | Integrated* |
+| Special Delivery | Integrated* |
+| Tundra Exploration | Integrated* |
 | Making History | Integrated |
-| Special Delivery | Integrated |
 | Airplane Plus | Supported* |
 | Cryogenic Engines | Supported* |
 | Far Future Technologies | Supported* |
@@ -53,7 +54,6 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Restock+ | Supported* |
 | Stockalike Mining Expansion | Supported* |
 | Stockalike Station Parts Redux | Supported* |
-| Tundra Exploration | Supported* |
 | Tundra Technologies | Supported* |
 | Blueshift | Supported |
 | Blue Steel/Commonwealth Aeronautics | Supported |
