@@ -1,4 +1,5 @@
-#Mod Support
+**#Mod Support**
+
 We support a pretty big selection of mods in the Skyhawk Science System. In order to help organize them, I've created a system that I call "dependency levels" to help explain how they all fit in. There a few different tiers of dependency levels, which go as follows:
 
 **Hard Requirement** - Must be installed for SSS to properly function (Ex. Community Resource Pack)
