@@ -39,7 +39,7 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Mk3 Expansion | Supported* |
 | Near Future Aeronautics | Supported* |
 | Near Future Construction | Supported* |
-| Near Future Electrics | Supported* |
+| Near Future Electrics** | Supported* |
 | Near Future Exploration | Supported* |
 | Near Future Launch Vehicles | Supported* |
 | Near Future Propulsion | Supported* |
@@ -98,5 +98,7 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Interstellar Fuel Switch | [See here](https://github.com/CessnaSkyhawk/SkyhawkScienceSystem/wiki/Interstellar-Fuel-Switch) |
 
 *Kopernicus is required in order to get the custom science multipliers, and is thus recommended for proper balance. As this tech tree is designed w/ 2.5 scale in mind anyways, I assume most people will already have it.
+
+**NFE support is available for both the current release, and the incomplete update on github. Either one works, but you will lose out on some reactors with either version
 
 `Editors Note - notepad++'s feature to add text at the beginning of the line w/ ^ and at the end with $ is really handy for making big tables like this!`
