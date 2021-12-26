@@ -97,4 +97,6 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Ziegler Launch System | Supported |
 | Interstellar Fuel Switch | [See here](https://github.com/CessnaSkyhawk/SkyhawkScienceSystem/wiki/Interstellar-Fuel-Switch) |
 
+*Kopernicus is required in order to get the custom science multipliers, and is thus recommended for proper balance. As this tech tree is designed w/ 2.5 scale in mind anyways, I assume most people will already have it.
+
 `Editors Note - notepad++'s feature to add text at the beginning of the line w/ ^ and at the end with $ is really handy for making big tables like this!`
