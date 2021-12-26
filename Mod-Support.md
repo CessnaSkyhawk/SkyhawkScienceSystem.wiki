@@ -7,7 +7,7 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 
 **Integrated** - Alongside everything in supported, custom mechanics are made compatible with SSS balance, and custom science experiments and parts are rebalanced to fit SSS (Ex. Coatl Aerospace)
 
-**Supported** - Parts are given SSS tech placements, and basic patches (hypergolic engines and tankswitches) are applied, but other things, such as custom science experiments or custom mechanics are not (Ex. Tarsier Space Telescopes)
+**Supported** - Parts are given SSS tech placements, and basic patches (hypergolic engines and tankswitches) are applied, but other things, such as custom science experiments or custom mechanics are not (Ex. DeepFreeze)
 
 **Supported/Integrated** (with a *) - Mods within their respective tiers which I highly recommend considering for your playthrough, as they help to fill out empty parts of the tree, and otherwise are very enjoyable to play
 
@@ -25,7 +25,9 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Rational Resources Nuclear Family | Soft Requirement |
 | Rational Resources Parts | Soft Requirement |
 | Coatl Aerospace/Probes Plus | Integrated* |
+| Explodium Breathing Engines | Integrated* |
 | Making History | Integrated |
+| Special Delivery | Integrated |
 | Airplane Plus | Supported* |
 | Cryogenic Engines | Supported* |
 | Far Future Technologies | Supported* |
@@ -52,10 +54,12 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | Stockalike Station Parts Redux | Supported* |
 | Tundra Exploration | Supported* |
 | Tundra Technologies | Supported* |
+| Blueshift | Supported |
 | Blue Steel/Commonwealth Aeronautics | Supported |
 | BonVoyage | Supported |
 | Boring Crew Services | Supported |
 | Breaking Ground | Supported |
+| BumbleBee | Supported |
 | Chrayol Design Org | Supported |
 | CommNetAntennasExtension | Supported |
 | Commonwealth Rocketry Establishment | Supported |
@@ -68,6 +72,8 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | GemstoneLV | Supported |
 | HabTech2 | Supported |
 | Hephaistos | Supported |
+| HullCameraVDS | Supported |
+| Inline Ballutes | Supported |
 | KeR-7 | Supported |
 | Kerbal Attachment System | Supported |
 | Kerbal Engineer | Supported |
@@ -82,14 +88,19 @@ We support a pretty big selection of mods in the Skyhawk Science System. In orde
 | MechJeb | Supported |
 | Missing Robotics | Supported |
 | MK-33 | Supported |
+| Modular Launch Pads | Supported |
+| Netherdyne Mass Drivers | Supported |
 | PhotonCorp | Supported |
+| Procedural Parts/Fairings| Supported |
 | Provenance Aerospace | Supported |
 | reDIRECT | Supported |
 | RemoteTechRedev | Supported |
+| RN_US_Rockets (Aerobee only) | Supported |
 | Rocket Motor Menagerie | Supported |
+| SCANsat | Supported |
 | Shangsheng Orbital | Supported |
 | Shuttle Orbiter Construction Kit | Supported |
-| Special Delivery | Supported |
+| Smart Parts | Supported |
 | Stockish Project Orion | Supported |
 | Tea Kettle RCS | Supported |
 | UniversalStorage2 | Supported |
